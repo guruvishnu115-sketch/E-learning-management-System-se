@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#253247;line-height:1.55}
+.topbar{background:#183b66;color:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.brand{font-size:1.25rem;font-weight:bold;color:#fff;text-decoration:none}
+nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none}
+.nav-user{font-size:.9rem;color:#dce8f7}
+.container{max-width:1100px;margin:28px auto;padding:0 18px;min-height:75vh}
+.hero{background:#dceaf8;padding:30px;border-radius:14px;margin-bottom:25px}
+.hero h1{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e0e7ef;border-radius:12px;padding:20px;margin:14px 0;box-shadow:0 3px 12px rgba(20,50,80,.05)}
+.card h3{margin-top:0}
+small{color:#66758a}
+.form{max-width:620px}
+.form label{display:block;font-weight:600;margin:14px 0}
+input:not([type=radio]),textarea,select{display:block;width:100%;padding:11px;margin-top:6px;border:1px solid #cbd5e1;border-radius:7px;font:inherit;background:#fff}
+button,.button{display:inline-block;background:#1769aa;color:#fff;border:0;border-radius:7px;padding:10px 16px;font:inherit;text-decoration:none;cursor:pointer}
+button:hover,.button:hover{background:#105286}
+.radio{font-weight:normal!important}
+.radio input{display:inline;width:auto}
+.notice{background:#e4f5e9;border-left:4px solid #2e8b57;padding:12px 15px;border-radius:6px;margin:15px 0}
+.error{color:#a21d1d;background:#fde8e8;padding:12px;border-radius:6px}
+.badge{display:inline-block;background:#dff4e5;color:#236a3d;padding:5px 10px;border-radius:20px}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{padding:12px;border:1px solid #dce3eb;text-align:left}
+th{background:#eaf1f8}
+.footer{text-align:center;padding:20px;background:#e8edf3;color:#657286}
